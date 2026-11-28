@@ -6,6 +6,7 @@
     <style>
       body {
         background-color: bisque;
+        margin: 0;
       }
       .center {
         text-align: center;
@@ -41,127 +42,1264 @@
         margin: 0;
         padding: 0.5rem;
       }
+      .page-header {
+        padding: 0.75rem 1rem 0.25rem;
+      }
+      .page-header .nav {
+        padding: 1.25rem 4rem;
+      }
+      .quadrants {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 420px 420px;
+        gap: 1rem;
+        padding: 0 1rem 1rem;
+      }
+      .quadrant {
+        min-width: 0;
+        min-height: 0;
+        overflow-y: auto;
+        border: 1px solid rgba(0, 0, 0, 0.35);
+        box-sizing: border-box;
+        background-color: rgba(255, 255, 255, 0.12);
+      }
+      .top-left {
+        grid-column: 1;
+        grid-row: 1;
+      }
+      .top-right {
+        grid-column: 2;
+        grid-row: 1;
+      }
+      .bottom-left {
+        grid-column: 1;
+        grid-row: 2;
+      }
+      .bottom-right {
+        grid-column: 2;
+        grid-row: 2;
+      }
+      .medialog,
+      .brainwaves {
+        padding: 0.5rem 1rem 1rem;
+      }
+      .brainwaves h2 {
+        text-align: center;
+      }
+      table {
+        max-width: 100%;
+      }
+      .page-footer {
+        padding: 0.5rem 1rem 1.5rem;
+      }
+      .page-footer .medialog {
+        max-height: 600px;
+        overflow-y: auto;
+        border-top: 1px solid rgba(0, 0, 0, 0.35);
+      }
+      @media (max-width: 700px) {
+        .quadrants {
+          grid-template-columns: 1fr;
+          grid-template-rows: 260px 260px 260px 260px;
+          height: auto;
+        }
+        .top-left,
+        .top-right,
+        .bottom-left,
+        .bottom-right {
+          grid-column: 1;
+        }
+        .top-left {
+          grid-row: 1;
+        }
+        .top-right {
+          grid-row: 2;
+        }
+        .bottom-left {
+          grid-row: 3;
+        }
+        .bottom-right {
+          grid-row: 4;
+        }
+      }
     </style>
   </head>
   <body>
-    <h1 class="center">welcome to chillbrain lanes</h1>
-    <p class="center">(i don't actually own a bowling alley. sorry.)</p>
-    <img src="gifs/welcometomyhomepage.gif" class="centerimage" />
-    <ul class="center nav">
-      <li class="navitem"><a href="about.html">about me</a></li>
-      <li class="navitem"><a href="brainwaves.html">brainwaves</a></li>
-      <li class="navitem"><a href="posts.html">blog</a></li>
-    </ul>
-    <h2 class="center">
-      <img src="gifs/new.gif" />
-      new stuff
-      <img src="gifs/look.gif" />
-    </h2>
-    <table>
-      <tr>
-        <th>name</th>
-        <th>posted</th>
-      </tr>
-      <tr>
-        <td>
-          <a href="everybodycube/index.html">a cube drawn by everybody!</a>
-        </td>
-        <td>8/31/26</td>
-      </tr>
-      <tr>
-        <td>
-          <a href="yellowbox/index.html">yellow box season 4!</a>
-        </td>
-        <td>8/3/26</td>
-      </tr>
-      <tr>
-        <td>
-          <a href="puzzles/2026submissions.html"
-            >2026 magic puzzle submissions!</a
-          >
-        </td>
-        <td>7/24/26</td>
-      </tr>
-      <tr>
-        <td>
-          <a href="yellowbox/patchnotes/7426.html"
-            >new yellow box patch notes!</a
-          >
-        </td>
-        <td>7/4/26</td>
-      </tr>
-    </table>
-    <h2 class="center">
-      <img src="gifs/wizardwalk.gif" style="width: 100px" />
-      site atlas
-      <img src="gifs/map.gif" style="width: 90px" />
-    </h2>
-    <ul class="center">
-      <li><a href="yellowbox/index.html">yellow box</a></li>
-      <li><a href="everybodycube/index.html">a cube drawn by everybody</a></li>
-      <li><a href="msehub.html">custom magic sets hub</a></li>
-      <li>
-        <a href="https://www.tumblr.com/pokemonunderground"
-          >pokémon underground blog</a
+    <header class="page-header">
+      <h1 class="center">welcome to chillbrain lanes</h1>
+      <p class="center">(i don't actually own a bowling alley. sorry.)</p>
+      <img src="gifs/welcometomyhomepage.gif" class="centerimage" />
+    </header>
+    <main class="quadrants">
+      <section class="quadrant top-left">
+        <h2 class="center">
+          <img src="gifs/new.gif" />
+          new stuff
+          <img src="gifs/look.gif" />
+        </h2>
+        <table>
+          <tr>
+            <th>name</th>
+            <th>posted</th>
+          </tr>
+          <tr>
+            <td>redesigned home page and new media log!</td>
+            <td>11/27/26</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="everybodycube/index.html">a cube drawn by everybody!</a>
+            </td>
+            <td>8/31/26</td>
+          </tr>
+          <tr>
+            <td>
+              <a href="puzzles/2026submissions.html"
+                >2026 magic puzzle submissions!</a
+              >
+            </td>
+            <td>7/24/26</td>
+          </tr>
+        </table>
+        <h2 class="center">guestbook</h2>
+        <p class="center">
+          (the guestbook now has an approval process due to an abudance of spam.
+          sorry for the trouble, i'll try to check in every so often to approve
+          new messages!)<br />
+          <a href="https://www.ultraguest.com/view/1693442418"
+            ><img src="gifs/guestbooksign.gif"
+          /></a>
+        </p>
+      </section>
+      <section class="quadrant top-right medialog brainwaves">
+        <h1 class="center">brainwaves</h1>
+        <p>like twitter but only for me</p>
+        <p>
+          11/25/2026: if i was the mayor of a midsize american city i would ban
+          playing music for one week. the stated goal would be to encourage the
+          city to become the center of ai music production. i'd say for one week
+          you can't play music using instruments or write music normally you can
+          only make music using ai and this will be good for the local economy.
+          (this doesn't make any sense but the city council would believe it.)
+          think of all the publicity we'd generate from this. there would be
+          massive protests in the street of people playing trombones and kazoos
+          and shit and i would give the police the power to arrest people for
+          doing so, violently. we need bystanders to record real tiktok videos
+          of people getting tear gassed for playing the slide whistle or else
+          this doesn't work. every major news outlet and everyone involved in
+          the most important industry to the world economy would be talking
+          about our city and it would be thanks to this great plan to ban music.
+          sam altman would have to make a press release about how real music is
+          still good. this is a good idea.
+        </p>
+        <p>
+          11/23/2026: how many states have the vanity license plate DRACULA
+          taken. i think there might be some surprising ones where it's still
+          available
+        </p>
+        <p>
+          11/17/2026: it must be really confusing for people learning english as
+          a second language that gas (gasoline) isn't a gas (state of matter)
+        </p>
+        <p>
+          11/14/2026: new holiday i just came up with. you make neutral
+          observations about all of your friends. you can do observations about
+          their behavior or appearance but nothing that could be construed as
+          either an insult or a compliment as best you can. you save up these
+          observations all year and write them down and then once a year on the
+          holiday everyone gets together and says all the things they've noticed
+          about each other.
+        </p>
+        <p>
+          11/3/2026: when a fact hits me it doesn't hit me like a freight train
+          it hits me like lightweight affordable passenger rail
+        </p>
+        <p>
+          11/2/2026: they should make a pick 3 roguelike out of that old mobile
+          game where you throw the paper ball into the trash can
+        </p>
+        <p>10/29/2026: it must suck to be named claude right now</p>
+        <p>
+          10/20/2026: i miss when you would get a reward on a website and it
+          would be a download for a wallpaper. i don't actually it wasn't very
+          exciting but it was kind of amusing in hindsight
+        </p>
+        <p>
+          10/20/2026: there should be a roguelike where you play as paul revere
+        </p>
+        <p>
+          10/10/2026: did they just call the millenium puzzle form yugioh that
+          because it came out around the year 2000. i know they loved naming
+          stuff "millenium" back then.
+        </p>
+        <p>10/7/2026: why is it called mana crypt did the mana die</p>
+        <p>
+          10/2/2026: is missingno's "design" protected under copyright. it's not
+          a piece of art made by a human it's made as an unintended consequence
+          of a computer program. i think it might fall under the same provisions
+          as ai generated images not being able to be copyrighted because a
+          human didn't make it. anyways there should be a missingno emoji
+        </p>
+        <p>
+          10/1/2026: i bet tj "henry" yoshi has very complicated feelings about
+          his legacy
+        </p>
+        <p>
+          9/19/2026: it's kind of fucked up that the "happy ending" in the song
+          billy joe mcguffey from jonah a veggietales movie is that he got a
+          "great big college loan". like can you imagine the predatory interest
+          rates they put on that. that poor kid is gonna be paying off that debt
+          for the rest of his life.
+        </p>
+        <p>
+          9/6/2026: watching movies must be such a different experience if
+          you've lived in new york city your whole life. you're just like wow i
+          know that street.
+        </p>
+        <p>
+          9/3/2026: it's really charming when google maps is like "hey you can
+          take this alternate route it's 20 minutes longer there's more traffic
+          and you'll get kicked in the dick three times but it's an option"
+        </p>
+        <p>
+          8/28/2026: "motley cruise" would be a really good name for a road trip
+          themed ttrpg
+        </p>
+        <p>8/23/2026: guy who calls impact play "percussive maintenance"</p>
+        <p>
+          8/14/2026: sitcom b plot where someone needs to fix a wobbly table and
+          they know you do that with a book so they go to the library to check
+          out a book to use to prop up their table leg and they bring a
+          measuring tape to measure all the books to find the one that's the
+          right thickness
+        </p>
+        <p>
+          8/14/2026: 1000 blank white cards but for miniatures. everyone builds
+          little guys out of clay and toothpicks and garbage and stuff. could be
+          cool.
+        </p>
+        <p>
+          8/7/2026: they should make a pick 3 roguelike version of those old
+          track and field games that were just button mashing minigames. there
+          were so many of those.
+        </p>
+        <p>
+          7/21/2026: frank miller is a good name for someone whose job it is to
+          grind up hot dogs into flour
+        </p>
+        <p>
+          6/30/2026: i went to classes in a building named benton hall for 4
+          years and i never once heard anyone make a ben 10 joke about it. we
+          are a failed society.
+        </p>
+        <p>
+          6/25/2026: i like it when there's a tournament called a cup. maybe
+          this is why i like monster rancher 2 so much
+        </p>
+        <p>
+          6/15/2026: "kusoge" is great because there's not really an existing
+          english word that means the same thing. you can say "shit game" but
+          that doesn't have the level of affection that kusoge has. "guilty
+          pleasure" isn't really right either. it's just a shit game that you
+          love. really good word to add to english.
+        </p>
+        <p>
+          6/6/2026: when i was a kid i never understood the point of a fire
+          blanket. because fire is hot and blankets make you warmer why would
+          you want that
+        </p>
+        <p>
+          5/20/2026: no matter how I pronounce the word pedagogy it always
+          sounds like i'm doing it wrong
+        </p>
+        <p>
+          5/12/2026: i think the biggest difference between smash 4 and ultimate
+          is that smash ultimate has an immortal soul but is going to hell when
+          it dies whereas smash 4 does not have a soul and will not have any
+          afterlife
+        </p>
+        <p>
+          4/21/2026: can i beat pokemon red while burdened by guilt. can i beat
+          dark souls 3 without reconciling with the person i once was. can i
+          beat super mario world if i can never wash the blood off my hands.
+        </p>
+        <p>4/15/2026: sticker worn by a politician that says "i vetoed"</p>
+        <p>
+          3/22/2026: do you think most settings with magic have a spell to
+          reverse male pattern baldness. i think that would be a high priority
+          for a wizard to invent
+        </p>
+        <p>
+          3/17/2026: the next pokemon game should have the water starters listed
+          before the fire starters in the pokedex because I want to see how
+          angry people get about it
+        </p>
+        <p>
+          2/27/2026: on my deathbed I will say that I wish I earned more points
+          with my purchases
+        </p>
+        <p>2/23/2026: to me all bullets are hell</p>
+        <p>
+          2/15/2026: gonna make a youtube video called "why i love ai" and it's
+          just a video about why allen iverson is my favorite nba player
+        </p>
+        <p>
+          2/12/2026: sports gambling website called "the jock market" is this
+          anything
+        </p>
+        <p>
+          2/5/2026: me and my brother were talking today about a riff on sic
+          semper tyrannis except it's six seven tyrannis do you guys think
+          there's anything there
+        </p>
+        <p>
+          2/1/2026: new discourse i just came up with: is it ableist to call the
+          sound on a tv being off "mute"
+        </p>
+        <p>
+          1/29/2026: guy who learned the word zine before the word magazine and
+          thinks magazines are just right wing zines
+        </p>
+        <p>
+          1/23/2026: in another 10 years smosh should have a vegas residency
+        </p>
+        <p>
+          1/14/2026: heated rivalry is such a whatever name for that show. are
+          you telling me they couldn't have hired one of a thousand ao3 writers
+          to come up with a better name for their sports yaoi
+        </p>
+        <p>
+          1/8/2026: drop tower amusement park ride where the amount of time they
+          keep you at the time really widely varies. like it can be up to a half
+          an hour. so when it happens you're really not expecting it but it also
+          might happen in 20 seconds you don't know. you can't rest on your
+          laurels
+        </p>
+        <p>
+          1/2/2026: people talk up hamburgers a lot but I think the most
+          definitive usamerican foodstuffs is hot dog mac and cheese
+        </p>
+        <p>
+          12/31/2025: i bet pinball fans have crazy discourse about how none of
+          the major pinball manufacturers make non-licensed tables any more.
+          like universes beyond discourse but if there was literally nothing
+          else even from all of magic's competitors
+        </p>
+        <p>
+          12/30/2025: the thing they don't tell you about going to a pizza
+          restaurant is that every meal comes with free all you can eat parmesan
+          cheese
+        </p>
+        <p>
+          12/25/2025: if you work at the ER but then have to go to the ER do you
+          think that's awkward for your coworkers
+        </p>
+        <p>
+          12/11/2025: entomologist: what should we name this new type of
+          spider... what about "long legs". other entomologist who's really
+          kinky: i like that. let me expand on that.
+        </p>
+        <p>
+          11/16/2025: it's fucked up that they made a game called pikmin so soon
+          after they made a game called pokemon right
+        </p>
+        <p>
+          11/15/2025: is there a male equivalent to the word "babe". if not we
+          should make one
+        </p>
+        <p>
+          11/12/2025: "grand slam" is maybe the best name for any sports thing
+          ever
+        </p>
+        <p>
+          11/8/2025: something i like about the name visual novel is it just
+          sounds like a name for a comic. nothing about it says "this is
+          something you do on the computer".
+        </p>
+        <p>
+          11/5/2025: in hindsight game boy is a very silly name. like why did
+          they gender it
+        </p>
+        <p>10/23/2025: smoking that shit that made the rumble malevolent</p>
+        <p>
+          10/20/2025: i think on paper the blues brothers would make for great
+          rpg protagonists but the biggest problem is they can never actually
+          fight back. the only way they get out of trouble is by running away so
+          you wouldn't want to have any combat
+        </p>
+        <p>
+          10/16/2025: has there yet been a video game with a dynamic sunburn
+          mechanic. i think this would be a good mechanic for death stranding 3
+        </p>
+        <p>
+          10/4/2025: never understood the whole "you'd be prettier if you smiled
+          more" thing. the most attractive thing a woman can do is scowl at me
+        </p>
+        <p>
+          9/25/2025: the weirdest thing about the aeris/aerith thing to me is
+          that they changed which one is used in english. feels like that just
+          creates more confusion. street fighter has been rocking with the
+          swapped names for balrog/vega/bison for 35 years but square just had
+          to change theirs and now it's even more of an argument.
+        </p>
+        <p>
+          9/22/2025: the simple machines are such fraud bullshit. an inclined
+          plane is just a big wedge. fuck off with that
+        </p>
+        <p>
+          9/21/2025: it's nice that 2020 was such a bad year where so many
+          things changed because it means that there's a nice demarcation point
+          for the 2020s as a decade. huge for people who categorize culture by
+          decades
+        </p>
+        <p>
+          9/9/2025: i think if you lose the opening coin toss in football you
+          should be able to draw a card on your first turn
+        </p>
+        <p>
+          9/7/2025: the "how often do you think about the roman empire" question
+          is skewed in kind of a weird way if you're a christian who listens to
+          a gospel reading every week
+        </p>
+        <p>8/24/2025: guitar sticker that says "this machine plays music"</p>
+        <p>
+          8/4/2025: being in grade school gave me a very skewed perception about
+          how much head lice would matter to my day to day life
+        </p>
+        <p>7/29/2025: drunken master but for weed is that anything</p>
+        <p>
+          7/25/2025: s'mores flavored stuff is such bullshit. s'mores are about
+          the journey not the destination.
+        </p>
+        <p>
+          7/20/2025: "foul ball" is such a funny term. that ball was nasty.
+          straight up rancid ball. disgusting.
+        </p>
+        <p>
+          7/20/2025: rainforest cafe drive thru that's also a car wash. you
+          order you food, you go through a car wash tunnel that's all themed
+          with music and lighting and stuff. and it's a car wash because of the
+          rain so it's perfect. and then at the end of the tunnel you get your
+          food.
+        </p>
+        <p>
+          7/15/2025: so many things on the google play store aren't used for
+          play. they should separate it into the google play store and the
+          google work store
+        </p>
+        <p>
+          7/8/2025: had a dream last night that there was an anime that got
+          really popular that was explicitly a riff on the pbs show antiques
+          roadshow but there was yuri. and all my friends got really really into
+          it. i think this might be a million dollar idea.
+        </p>
+        <p>
+          7/2/2025: it sucks that there's no universal word for "experienced a
+          piece of media" that covers all of reading, watching, playing etc. i
+          propose "smoked". like "what's the best piece of media you've smoked
+          in the past week?" rolls off the tongue so well
+        </p>
+        <p>
+          6/13/2025: in "fly like an eagle" by the steve miller band there's a
+          line that says "shoe the children, with no shoes on their feet" but
+          because nobody uses "shoe" as a verb and there's a pause before the
+          second half that explains what he means i always hear it as "shoo the
+          children." like get out of here
+        </p>
+        <p>6/6/2025: they should make "miller low life" for criminals</p>
+        <p>6/4/2025: what if there were pretzel ice cream cones</p>
+        <p>5/30/2025: italian resturaunt named "carb uncle" is that anything</p>
+        <p>
+          5/24/2025: they need to make a keyboard with a dedicated emdash key
+          just for me. love an emdash.
+        </p>
+        <p>
+          5/20/2025: just learned that like 2 days before i made that brainwave
+          with a joke about diddy kong having the nintendo logo on his hat that
+          they revealed a new diddy kong design where he doesn't have the logo
+          any more. sorry everyone.
+        </p>
+        <p>
+          5/19/2025: when I say gg I don't mean good game. i mean GREAT game. i
+          mean it more than everyon else
+        </p>
+        <p>
+          5/18/2025: diddy kong and terry bogard must go to the same haberdasher
+        </p>
+        <p>
+          5/18/2025: gavin verhey should go on hot ones. not maro though. i
+          think he would cry
+        </p>
+        <p>
+          5/13/2025: i like that there's two nfl teams called the broncos and
+          the colts. you can have a horse battle
+        </p>
+        <p>5/9/2025: does anyone care about net neutrality any more</p>
+        <p>5/7/2025: the baltimore oracles is that anything</p>
+        <p>
+          5/6/2025: big fan of how the word most enthusiastically sang in the
+          song god bless america is "foam". they just fucking love foam
+        </p>
+        <p>
+          5/2/2025: they should make "serialized gumballs" where when you get a
+          gumball from a gumball machine it has a rare chance to be a 1/100
+          stamped "golden gumball" or similar.
+        </p>
+        <p>
+          4/11/2025: when 16 by 9 became the standard people who had to port old
+          arcade games must've been so annoyed. like on a 4 by 3 screen you were
+          already having to either squish everything, add black bars on the
+          side, or make the screen scroll. now the screens are even wider so
+          it's even worse.
+        </p>
+        <p>
+          3/30/2025: once we discovered pretzel buns why didn't we stop making
+          every other kind of bun
+        </p>
+        <p>
+          3/14/2025: i want to meet someone who collects lunchboxes. i want them
+          to tour me around their collection of rare, weird, or historically
+          significant lunchboxes. i want to learn about lunchbox history
+        </p>
+        <p>
+          3/9/2025: one of the things I will regret on my deathbed is that I
+          will never write something with as good of a title as The
+          Assassination of Jesse James by the Coward Robert Ford
+        </p>
+        <p>
+          3/4/2025: if the US government collapses i hope it happens exactly
+          next year so it'll be exactly 250 years. that would be very
+          aesthetically pleasing.
+        </p>
+        <p>
+          2/24/2025: how much food is wasted every year in the shattered remains
+          of taco bell crunchy tacos. they never stay together and taco bell has
+          to know this yet they continue perpetuating this cycle of violence.
+        </p>
+        <p>2/19/2025: forty shouldn't be spelled like that</p>
+        <p>
+          2/14/2025: i just realized that 3 out of my last 4 brainwaves were
+          about pokemon. if you're reading these from the top right now it
+          probbaly looks like this is all i ever think about. i promise this is
+          not true. or at least not as true as this makes it look.
+        </p>
+        <p>
+          2/13/2025: i bet the first guy to make the "lord helix" joke in the
+          twitch plays pokemon chat is still annoying about it. like it's always
+          a fact during two truths and a lie and nobody ever chooses it as a lie
+          because nobody at the company christmas party knows what twitch plays
+          pokemon is.
+        </p>
+        <p>
+          1/25/2025: what the fuck is the name rater's problem. no matter what
+          he always says you need a new name for your pokemon. what kind of
+          fucking reviewer is this guy
+        </p>
+        <p>
+          1/16/2025: chain mail armor. send this armor to 10 people or you won't
+          find a girlfriend this year
+        </p>
+        <p>
+          1/14/2025: i love that potions in pokemon are still called that. it
+          feels like a placeholder name they were gonna change to something more
+          appropriate to the setting but then they just never got around to it.
+          and now we're stuck with them forever. that rules
+        </p>
+        <p>
+          12/30/2024: i think rocket league should have worldbuilding. tell me
+          about how this sport came to be tell me about who watches it. how does
+          the cultural centralization of the rocket league sport affect the
+          economy and politics of this world.
+        </p>
+        <p>
+          12/23/2024: baseball should have stage bans and counterpicks and stuff
+          like melee. it's the sport where different stadiums matter most it
+          just makes sense.
+        </p>
+        <p>12/16/2024: mary tsu's the art of war is that anything</p>
+        <p>
+          12/7/2024: i wonder how "cheesy" came to mean the thing it does. how
+          does cheese equate to trite and sappy. cheese is cool come on guys
+        </p>
+        <p>
+          11/25/2024: i love the part in tom's diner where she says she's
+          "lookin' for the funnies." yeah me too
+        </p>
+        <p>
+          11/18/2024: good name for a fictional taco bell expy: empanada
+          valhalla
+        </p>
+        <p>
+          11/17/2024: a thing that kind of annoys me but is also kind of funny
+          is when people search "fear of (thing)" and find a "-phobia" word that
+          means exactly that so they take it as a fact even though it's just
+          something some internet rando made up one time
+        </p>
+        <p>
+          11/9/2024: are there people who sell the rules of sports on itch.io.
+          like indie sports. i think that would be cool
+        </p>
+        <p>
+          11/5/2024: how many "what street did you grow up on" security
+          questions do you think you could beat using public voting records
+        </p>
+        <p>
+          11/1/2024: lobster rolls are one of the greatest scams out there. it's
+          just a hot dog. i love lobster rolls this isn't a complaint but the
+          fact that literally everyone isn't constantly calling them lobster hot
+          dogs is crazy
+        </p>
+        <p>
+          10/5/2024: 47 feels bigger than 48. like if you say you've got 47% of
+          something it's like, sweet. if it's 48 it's like, well you're not at
+          50% yet
+        </p>
+        <p>
+          9/25/2024: the more i think about premier balls as a game mechanic the
+          more i absolutely love them. it's such a simple idea but it creates
+          such amazing opportunities for emergent narrative and making your
+          playthrough really feel like your own adventure
+        </p>
+        <p>
+          9/22/2024: has anyone ever made a fitness game that's a roguelike. i
+          feel like combining that replayability with something that's good for
+          you to do every day would be a real winning formula if it was done
+          right
+        </p>
+        <p>
+          9/21/2024: if stomach acid tasted good instead of bad do you think
+          different cultures would have different traditions surrounding induced
+          vomiting
+        </p>
+        <p>
+          9/14/2024: balatro's most important cultural contribution is reminding
+          everyone how good of a word "jumbo" is
+        </p>
+        <p>9/10/2024: why is the drink named sprite. is it like a fae drink</p>
+        <p>
+          9/7/2024: i wonder by how much if any the floss dance increased kids'
+          willingness to floss their teeth
+        </p>
+        <p>
+          8/27/2024: what the fuck is up with the foundation for a better life.
+          like what is their problem what is their ulterior motive. "courage.
+          pass it on." why should i.
+        </p>
+        <p>
+          8/5/2024: "climbing the ocean" would be a good name for a memoir of a
+          surfer
+        </p>
+        <p>
+          7/20/2024: just got curious if people were still doing the als ice
+          bucket challenge and it looks like people are bringing it back for its
+          10th anniversary. the world is beautiful
+        </p>
+        <p>
+          7/16/2024: so funny to me that elvis presley just forever claimed that
+          first name. there used to be lots of unrelated people named elvis
+          because it was a normal name, now there is only one elvis and people
+          who are named after that one elvis.
+        </p>
+        <p>
+          7/8/2024: never thought about the fact that "son of a bitch" is a
+          gendered term
+        </p>
+        <p>
+          7/6/2024: not massively into the sisyphus memes overall but I gotta
+          say telling someone "get it twisted" as a command is incredibly funny
+        </p>
+        <p>
+          6/30/2024: larry bird is such a goofy fucking name. to be named larry
+          bird and not be a total joke of a person is a real testament to his
+          talent
+        </p>
+        <p>
+          6/20/2024: i bet we could selectively breed an easy peel potato. we
+          did it for oranges how hard can it be
+        </p>
+        <p>
+          6/19/2024: is there a unicode character for the prince name symbol
+          thing. if not should there be
+        </p>
+        <p>6/10/2024: i fucking love the word dinger. incredible expletive.</p>
+        <p>
+          5/27/2024: why did they package freezie pops in those netted bags.
+          like the bags you get onions in. what's up with that.
+        </p>
+        <p>
+          5/24/2024: is writing fanfic about your parents selling you to
+          servitude to a boy band a format that transcends time. were people
+          writing this stuff about the beatles.
+        </p>
+        <p>
+          5/21/2024: how come we stopped having eunuchs in government. how come
+          that didn't catch on. lets bring that back.
+        </p>
+        <p>
+          5/6/2024: i'd like to see a list of cartoon characters that don't have
+          nipples but do have a belly button
+        </p>
+        <p>
+          4/29/2024: we have the elephant's foot and elephant ears. i propose we
+          continue naming more things after different elephant body parts.
+        </p>
+        <p>4/23/2024: is there a yaoi fandom for the novel hatchet.</p>
+        <p>
+          4/21/2024: lloyd is such a good name. why is it like that. fucked up
+          looking word.
+        </p>
+        <p>
+          4/20/2024: biscuits and gravy and beans on toast have more in common
+          than either side wants to admit.
+        </p>
+        <p>
+          4/14/2024: i think in the next 10 years we're gonna see a happy wheels
+          revival.
+        </p>
+        <p>
+          4/13/2024: going to the zoo and putting "break glass in case of
+          emergency" on all the enclosures.
+        </p>
+        <p>
+          4/12/2024: why do people still abbreviate the original playstation as
+          "psx" and not "ps1". stupid.
+        </p>
+        <p>
+          4/11/2024: when did we decide that the top 40 was the cutoff we cared
+          about for the billboard charts. that feels like such a strange number
+          to choose.
+        </p>
+        <p>
+          4/6/2024: the world would be a better place if people still posted
+          that one dancing spider man gif that's supposed to go with any song
+        </p>
+        <p>
+          4/5/2024: wrestling move called the "poetry slam" is that anything.
+        </p>
+        <p>
+          4/4/2024: it took me until now to realize "oomf" stands for "one of my
+          friends" and isn't just a fun nickname for someone who's your friend.
+        </p>
+        <p>
+          3/31/2024: do vgm artists have a different definition of remix than
+          everyone else. surely most of these are covers.
+        </p>
+        <p>
+          3/22/2024: i wish i never learned how pretzels were made. feels like
+          it ruined the magic.
+        </p>
+        <p>
+          3/19/2024: balatro is cool and all but when someone makes a euchre
+          roguelike that's when it'll be over for me
+        </p>
+        <p>
+          3/18/2024: shoutouts to whoever named beefsteak tomatoes cause you
+          were so right.
+        </p>
+        <p>3/17/2024: guy who buys dragon shields for the lore.</p>
+        <p>3/2/2024: really big fan of the word "befoul".</p>
+        <p>2/22/2024: when are they coming out with the number 3 pencil.</p>
+        <p>2/19/2024: we don't combine ice cream with cinnamon enough.</p>
+        <p>
+          2/18/2024: i wonder what correlations you can find between the
+          positions of college football players and their college majors. like i
+          bet qbs are way more likely to be philosophy majors.
+        </p>
+        <p>
+          2/10/2024: are there any video games about being an air traffic
+          controller. not like simulationy stuff i'm talking like an arcade
+          game. maybe with spaceships instead of planes. i think there's a lot
+          of experience there.
+        </p>
+        <p>
+          1/30/2024: guy who's never smoked but buys nicotine gum for the flavor
+        </p>
+        <p>
+          1/27/2024: i think "how many people want to fuck the cat in the hat"
+          would be a really interesting question if not for the live action film
+          skewing the results.
+        </p>
+        <p>
+          1/26/2024: why do smoke detectors even use batteries. why dont we just
+          plug those suckers in. "they're on the ceiling" okay then run power
+          through the ceiling. dumbass.
+        </p>
+        <p>
+          1/22/2024: guy who goes to the gas station just to watch the little
+          videos they play on the pump screens
+        </p>
+        <p>
+          1/19/2024: there's gotta be people who've used the little "audio
+          jungle" voice clip as a sample in music right. i wonder how common
+          that is it feels like an obvious joke to do.
+        </p>
+        <p>
+          1/15/2024: the fact that we still use x as the default variable in
+          algebra is fucked up. like that's already the multiplication symbol.
+          if you used literally any other letter this wouldn't be a problem.
+        </p>
+        <p>
+          1/12/2024: we have vice principals but i think it would be a better
+          example if they were virtue principals instead.
+        </p>
+        <p>
+          1/10/2024: every edit of that "you're listening to" meme that ends
+          with imagine dragons that does like, a thematic cover of the song is
+          missing the point. the whole joke is that radioactive by imagine
+          dragons
+          <i>doesn't</i> fit the hard rock station. that's the whole reason it's
+          funny that's the punchline. annoys me every time i see it.
+        </p>
+        <p>
+          1/5/2024: i love how youtube animators have a different definition of
+          "meme" than everyone else.
+        </p>
+        <p>
+          1/4/2024: has anyone made a cryptocurrency called "credits" yet.
+          that's exactly the kind of stupid that crypto people appreciate.
+        </p>
+        <p>
+          1/1/2024: if i ever put a game on steam i'm gonna make it have like
+          500 steam trading cards. getting all the steam trading cards will be
+          the hardest part of the game.
+        </p>
+        <p>
+          12/28/2023: it's so fucked up that you can only buy combos in the
+          little bags at gas stations. they know i would be too powerful if i
+          could buy giant family size bags of combos so they keep them from me.
+        </p>
+        <p>
+          12/27/2023: its so funny to me that michellin the tire company and
+          michellin the resturaunt reviewers? yeah those are the same company.
+          but hershey's ice cream and hershey's chocolate? two things that it
+          would actually make sense for the same company to make? nah those are
+          totally unrelated.
+        </p>
+        <p>
+          12/23/2023: in it's the most wonderful time of the year there's a
+          lyric that goes "there'll be scary ghost stories." is that a thing. do
+          people tell scary ghost stories on christmas. is this an old thing. we
+          need to bring this back.
+        </p>
+        <p>
+          12/19/2023: "cell phone" and "self own" are pronounced too similarly
+        </p>
+        <p>
+          12/18/2023: if you take magic mushrooms does that make you a mushroom
+          magician
+        </p>
+        <p>
+          12/15/2023: we say "groceries" but i've never heard anyone refer to
+          something as a single grocery. gonna start doing this.
+        </p>
+        <p>
+          12/7/2023: people always assume the other reindeer didn't like Rudolph
+          because of his glowing nose but the song never says that. maybe he was
+          just an asshole.
+        </p>
+        <p>
+          11/29/2023: i will never be able to take any portmanteau for a content
+          creator that has "tuber" in it seriously. like yeah alright potato
+          boy.
+        </p>
+        <p>11/28/2023: "iconoclast" is such a good word. underused.</p>
+        <p>
+          11/26/2023: you think there's a like, a fandom for the macy's
+          thanksgiving day parade. people who obsessively update a wiki and pop
+          off in a voice chat watching it every year.
+        </p>
+        <p>
+          11/25/2023: they should make the opposite of discord slow mode where
+          it works like the bus from speed.
+        </p>
+        <p>
+          11/4/2023: when was the last time a select button on a controller was
+          actually used to select something.
+        </p>
+        <p>11/4/2023: ranked competetive wedding shoe game is that anything.</p>
+        <p>
+          10/28/2023: do people actually like rumble in controllers. like
+          actively enjoy it rather than just tolerate it. i have never met this
+          person.
+        </p>
+        <p>10/27/2023: krark-clan ironworks? uh yeah i sure hope it does.</p>
+        <p>
+          10/25/2023: if you make a milkshake that's really thick and then give
+          me a plastic straw that's so thin that it just crumbles in on itself
+          the moment you try to drink it i encourage you to reevaluate where
+          your life choices have gotten you.
+        </p>
+        <p>
+          10/24/2023: i'm so glad i never got into geocaching. if i did that
+          would've consumed my life i would've gotten way too into it.
+        </p>
+        <p>
+          10/17/2023: big fan of the word "seaworthy." thinking about getting
+          really into calling things "seaworthy."
+        </p>
+        <p>
+          10/13/2023: i saw a real ice cream truck for the first time today.
+          like the kind that just drives around and plays music. i've lived in
+          the middle of nowhere for my whole life so i've just never experienced
+          this before. and i'm sure the ice cream is good but wow that song is
+          annoying. and it's so loud!
+        </p>
+        <p>
+          10/12/2023: how much of the reason puerto rico isn't a state is
+          because the government doesn't want to have to ship out new flags to
+          every government building in the country. and change all their
+          letterheads and graphics and stuff.
+        </p>
+        <p>
+          10/11/2023: i love that we call pizzas "pizza pies". that's so good we
+          don't appreciate that enough. like yeah that shit's a pie. love it.
+        </p>
+        <p>
+          10/10/2023: wanted to call someone a "ninny" today but before i did i
+          had to check to make sure it wasn't racist. that feels like a word
+          that could've been racist at some point.
+        </p>
+        <p>
+          10/8/2023: can you imagine how much the character design community
+          would suffer if the human body didn't scar. like if it was able to
+          perfectly heal wounds. think of all the thematic significance we would
+          lose.
+        </p>
+        <p>
+          10/2/2023: who is responsible for those shitty little plastic bags
+          they make you put produce in at the grovery store. the ones that are
+          impossible to open. i need to know whose fault this is.
+        </p>
+        <p>
+          9/30/2023: anyone else ever do that thing where you imagine a little
+          man running along a wall and jumping and climbing over all the
+          obstacles. or am i just nuts.
+        </p>
+        <p>
+          9/27/2023: if i'm ever in a band i'm gonna name the first album "self
+          titled" and then name the second one actually after the band. just to
+          confuse people.
+        </p>
+        <p>
+          9/21/2023: the three stooges co op beat em up: you can beat up and
+          push around your co op partners to extend combos and like pass enemies
+          off to each other. some rudimentary physics game elements but not so
+          much that it makes combo execution inconsistent
+        </p>
+        <p>
+          9/20/2023: playing wilds of eldraine limited makes you understand why
+          yugioh players hate ash so much.
+        </p>
+        <p>
+          9/14/2023: you know those big tv screens that play the news that show
+          up in movies when they need exposition. those aren't real are they.
+          can you imagine living in an apartment across the street from one of
+          those. they're loud enough that anyone on the sidewalk (or more often
+          standing on a building across from them) can hear them. that would be
+          the worst.
+        </p>
+        <p>
+          9/11/2023: if rain was a fictional worldbuilding concept i'd think it
+          was very silly.
+        </p>
+        <p>
+          9/9/2023: big respect to sweet baby ray's for refusing to make their
+          packaging look like their product is sold in more than like 2 stores.
+        </p>
+        <p>
+          9/9/2023: stolen bases are objectively the funniest rule in any major
+          sport. like yeah dude you can just cheat. it's cool. as long as you
+          don't get caught you're good.
+        </p>
+        <p>
+          9/8/2023: does anyone remember old chapter books you'd read in like
+          third grade where characters would have "photographic memory" where
+          they could just remmeber every detail of everything they'd ever seen.
+          apparently that's like a real thing. what the hell.
+        </p>
+        <p>
+          9/7/2023: my shopping list currently contains two items: toilet bowl
+          cleaner and beef broth. i hope i don't mix those two up.
+        </p>
+        <p>
+          9/6/2023: people always talk about tony hawk being sad about aging but
+          the song he's most associated with by way of his video games (superman
+          by goldfinger) is also about being sad about aging. the concept of
+          "getting old and depressed" just follows this man
+        </p>
+        <p>
+          9/4/2023: superhero named "burning man" who doesn't get why everyone
+          else thinks his name is so funny.
+        </p>
+        <p>9/4/2023: "lagoon" is such a wonderful word.</p>
+        <p>
+          9/3/2023: we only make one size of microwave. i think we are limiting
+          ourselves. think about the size of the bag of popcorn you could cook
+          in a really big microwave. (don't talk to me about making it with oil
+          in a skillet that ruins the point)
+        </p>
+        <p>
+          9/2/2023: pasta salad is so fucked up. we go through all the effort of
+          cooking the pasta and then we let it cool down again. it's wrong and
+          bad and i won't stand for it.
+        </p>
+        <p>
+          8/30/2023: not a new observation but god twitch plays pokemon was the
+          coolest shit.
+        </p>
+        <p>
+          8/29/2023: do you think there's some guy out there who's really into
+          drinking water and having it go down the wrong pipe. in like a sexual
+          way.
+        </p>
+        <p>8/28/2023: does anyone else rmemeber react world.</p>
+        <p>
+          8/27/2023: gay people booting up streets of rage 2 and listening to
+          the song from the first level: um i um. i don't think i can do this.
+        </p>
+        <p>
+          8/27/2023: it genuinely warms my heart that there's a tumblr fandom
+          for 17776. shoutouts to football.
+        </p>
+      </section>
+      <section class="quadrant bottom-left">
+        <h2 class="center">
+          <img src="gifs/wizardwalk.gif" style="width: 100px" />
+          site atlas
+          <img src="gifs/map.gif" style="width: 90px" />
+        </h2>
+        <ul class="center">
+          <li><a href="yellowbox/index.html">yellow box</a></li>
+          <li>
+            <a href="everybodycube/index.html">a cube drawn by everybody</a>
+          </li>
+          <li><a href="posts.html">blog posts</a></li>
+          <li><a href="about.html">about me</a></li>
+          <li><a href="msehub.html">custom magic sets hub</a></li>
+          <li>
+            <a href="https://www.tumblr.com/pokemonunderground"
+              >pokémon underground blog</a
+            >
+          </li>
+          <li><a href="puzzles/index.html">magic puzzles</a></li>
+          <li><a href="shandalar.html">shandalar 2003</a></li>
+          <li>
+            <a href="radio/index.html">chillbrain radio</a>
+          </li>
+          <li>
+            <a href="letsplay/starbeasts/index.html"
+              >star beasts or: how i learned to stop worrying and love the
+              wrap</a
+            >
+          </li>
+          <li>
+            <a href="christmas/home.html">classic christmas song throwdown</a>
+          </li>
+          <li><a href="stateroute52/index.html">state route 52</a></li>
+          <li>
+            <a href="posts.html">blog posts</a>
+          </li>
+          <li>
+            <a href="blogroll.html">blogroll</a>
+          </li>
+          <li>
+            <a href="https://ko-fi.com/drchillbrain">tip jar</a>
+          </li>
+        </ul>
+      </section>
+      <section class="quadrant bottom-right">
+        <div class="medialog">
+          <h1 class="center">media log</h1>
+          <h2>star trek ii: the wrath of khan</h2>
+          <h3>1982, movie. watched 11/27/26.</h3>
+          <p>3.5/5</p>
+          <p>
+            haven't seen any of the other star trek movies but people say this
+            is the best one. can't vouch for if they get any better than this
+            but i'm confident they get worse.
+          </p>
+          <h2>ravine</h2>
+          <h3>2017, tabletop game. played 11/19/26.</h3>
+          <p>2.5/5</p>
+          <p>
+            tricks you into thinking it's a strategy game when it's actually a
+            party game. didn't particularly enjoy a lot of elements of it but i
+            fuck with the idea of mixing and matching casual and strategy
+            mechanics like this. i think a different version of this idea could
+            have really worked for me but as is it's cool but not something i
+            feel the need to play again.
+          </p>
+          <h2>monster rancher battle card gb</h2>
+          <h3>1999, video game. dropped 11/12/26.</h3>
+          <p>2.5/5</p>
+          <p>
+            really charming little game with great animation and genuinely fun
+            card battling but it's soooo repetitive. just not enough content
+            here to stretch out for a full rpg. also probably the single worst
+            translation of any officially released game i've ever played.
+          </p>
+          <h2>videodrome</h2>
+          <h3>1983, movie. watched 10/31/26.</h3>
+          <p>4.5/5</p>
+          <p>
+            my roommate's favorite movie and i see why. wish i had this movie on
+            vhs so i could've watched it that way.
+          </p>
+          <h2>wildwood</h2>
+          <h3>2026, movie. watched 10/27/26.</h3>
+          <p>3/5</p>
+          <p>
+            can't rate it lower than 3 because it's maybe the most gorgeous
+            movie i've ever seen in my life but i cannot believe they worked on
+            this movie for like 15 years and never figured out the script sucked
+            this bad.
+          </p>
+          <h2>bubblebeast digidungeon</h2>
+          <h3>2024, video game. played 10/16/26.</h3>
+          <p>4/5</p>
+          <p>
+            very short but very cute and also free so you can't complain. great
+            music which was kind of essential for a game like this to be good.
+            having to play "worse" to get a better score is slightly unintuitive
+            but makes sense once you get the hang of it.
+          </p>
+          <h2>archive: movie night ranking</h2>
+          <p>
+            you've reached the start of the media log. this list is the ranking
+            of how much i liked the movies i watched at my old weekly movie
+            night with my friends, which has been archived here for posterity.
+            obviously there's a lot of other media i've smoked since movie night
+            stopped but i didn't write down anything formal for any of it.
+          </p>
+          <p>
+            unlike the rest of the these rankings are how i felt about them
+            immediately after watching them, and don't necessarily reflect my
+            thoughts on them after sitting with them for longer. when i ranked
+            an item on this list, its position never changed afterwards. (for
+            example, i was not primed for the amount of gore in ginger snaps
+            going in to it which made me dislike it but i like it a lot more
+            looking back.) movies are sorted within tiers, and tiers are given
+            the titles i gave them at the time plus what i'd roughly give the
+            items in that tier out of 5 in this media log today.
+          </p>
+          <h3>a new favorite (4.5-5)</h3>
+          <ul>
+            <li>garlic is as good as ten mothers (1980)</li>
+            <li>the blues brothers (1980)</li>
+            <li>head (1968)</li>
+            <li>cipher: the video (1989)</li>
+            <li>uncut gems (2019)</li>
+            <li>fargo (1996)</li>
+            <li>speed racer (2008)</li>
+            <li>cast a deadly spell (1991)</li>
+            <li>
+              the adventures of buckaroo banzai across the 8th dimension (1984)
+            </li>
+            <li>after hours (1985)</li>
+          </ul>
+
+          <h3>excellent movies (4)</h3>
+          <ul>
+            <li>little shop of horrors (1986)</li>
+            <li>rrr (2022)</li>
+            <li>rotting in the sun (2023)</li>
+            <li>a shot in the dark (1964)</li>
+            <li>thoroughbreds (2017)</li>
+            <li>holy motors (2012)</li>
+            <li>wizards (1977)</li>
+            <li>peter pan goes wrong (2016)</li>
+            <li>the naked gun (1988)</li>
+            <li>kirikou and the sorceress (1998)</li>
+            <li>the banshees of inisherin (2022)</li>
+            <li>dragon ball: son goku fights, son goku wins (1990)</li>
+            <li>the dark crystal (1982)</li>
+          </ul>
+
+          <h3>real good movies (3.5)</h3>
+          <ul>
+            <li>brick (2005)</li>
+            <li>eternity (2025)</li>
+            <li>wallace &amp; gromit: vengeance most fowl (2024)</li>
+            <li>the lost boys (1987)</li>
+            <li>down with love (2003)</li>
+            <li>singin' in the rain (1952)</li>
+            <li>war of the satellites (1958)</li>
+            <li>by design (2025)</li>
+            <li>only lovers left alive (2013)</li>
+          </ul>
+
+          <h3>good movies (3)</h3>
+          <ul>
+            <li>mononoke the movie: phantom in the rain (2024)</li>
+            <li>boiling point (2021)</li>
+            <li>persona (1966)</li>
+            <li>butch cassidy and the sundance kid (1969)</li>
+            <li>crash (1996)</li>
+            <li>chuck &amp; buck (2000)</li>
+            <li>romeo + juliet (1996)</li>
+            <li>the pirates of penzance (1983)</li>
+            <li>when harry met sally (1989)</li>
+            <li>
+              hocus pocus (1993) (lowkey i wasn't really paying attention to
+              this one)
+            </li>
+          </ul>
+
+          <h3>alright movies (2-2.5)</h3>
+          <ul>
+            <li>pan's labyrinth (2006)</li>
+            <li>emma. (2020)</li>
+            <li>stargate (1994)</li>
+            <li>the mummy (1999)</li>
+            <li>the cabin in the woods (2011)</li>
+            <li>the night stalker (1972)</li>
+            <li>i hired a contract killer (1990)</li>
+            <li>attack of the 50 foot woman (1958)</li>
+            <li>scarface (1983)</li>
+            <li>stardust (2007)</li>
+          </ul>
+
+          <h3>blegh movies (1-1.5)</h3>
+          <ul>
+            <li>clerks (1994)</li>
+            <li>hellraiser (1987)</li>
+            <li>interview with the vampire (1994)</li>
+            <li>anna karenina (2012)</li>
+            <li>ginger snaps (2000)</li>
+          </ul>
+
+          <h3>real bad movies (0-0.5)</h3>
+          <ul>
+            <li>buffy the vampire slayer (1992)</li>
+            <li>the lawnmower man (1992)</li>
+            <li>poolhall junkies (2002)</li>
+            <li>imaginaerum (2012)</li>
+            <li>
+              i want to be neenja: the movie (2024) (the worst movie i have seen
+              in my life)
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="page-footer">
+      <p class="center" style="margin-top: 0px; margin-bottom: 0px">
+        <a href="https://www.colossalkickoff.com/"
+          ><img
+            src="files/colossalkickoff.png"
+            class="centerimage"
+            style="width: 400px"
+        /></a>
+        <br />
+        <a href="https://www.colossalkickoff.com/"
+          >available now!! i worked on this game go check it out!!</a
         >
-      </li>
-      <li><a href="puzzles/index.html">magic puzzles</a></li>
-      <li><a href="shandalar.html">shandalar 2003</a></li>
-      <li>
-        <a href="radio/index.html">chillbrain radio</a>
-      </li>
-      <li>
-        <a href="letsplay/starbeasts/index.html"
-          >star beasts or: how i learned to stop worrying and love the wrap</a
-        >
-      </li>
-      <li>
-        <a href="christmas/home.html">classic christmas song throwdown</a>
-      </li>
-      <li><a href="stateroute52/index.html">state route 52</a></li>
-      <li>
-        <a href="posts.html">blog posts</a>
-      </li>
-      <li>
-        <a href="blogroll.html">blogroll</a>
-      </li>
-      <li>
-        <a href="https://ko-fi.com/drchillbrain">tip jar</a>
-      </li>
-    </ul>
-    <h2 class="center">guestbook</h2>
-    <p class="center">
-      (the guestbook now has an approval process due to an abudance of spam.
-      sorry for the trouble, i'll try to check in every so often to approve new
-      messages!)<br />
-      <a href="https://www.ultraguest.com/view/1693442418"
-        ><img src="gifs/guestbooksign.gif"
-      /></a>
-    </p>
-    <p class="center" style="margin-top: 0px; margin-bottom: 0px">
-      <a href="https://www.colossalkickoff.com/"
-        ><img
-          src="files/colossalkickoff.png"
-          class="centerimage"
-          style="width: 400px"
-      /></a>
-      <br />
-      <a href="https://www.colossalkickoff.com/"
-        >available now!! i worked on this game go check it out!!</a
-      >
-    </p>
-    <!--<p class="center">
-      <img src="gifs/saxophone.gif" />
-      <img src="gifs/drum.gif" />
-      <img src="gifs/guitar.gif" />
-    </p>
-    <audio controls>
-      <source src="files/ampplains.ogg" type="audio/ogg" />
-    </audio>-->
-    <p class="center">
-      <a href="https://pfq.link/?WDV4q"
-        ><img src="https://pfq.link/?WDV4q=party_oras.png"
-      /></a>
-    </p>
+      </p>
+      <p class="center">
+        <a href="https://pfq.link/?WDV4q"
+          ><img src="https://pfq.link/?WDV4q=party_oras.png"
+        /></a>
+      </p>
+    </footer>
   </body>
 </html>
