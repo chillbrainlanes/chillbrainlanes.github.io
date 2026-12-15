@@ -72,6 +72,9 @@ function clearData() {
 
 function updateScore() {
   const el = document.getElementById("score");
+  if (!el) {
+    return;
+  }
   try {
     const raw = localStorage.getItem("quizSharedScore");
     const display = raw === null ? "0" : raw;

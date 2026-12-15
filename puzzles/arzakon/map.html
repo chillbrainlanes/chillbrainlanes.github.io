@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Return of Arzakon!</title>
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <audio src="audio/home.wav" autoplay loop></audio>
+    <header class="intro">
+      <h1>The Return of Arzakon!</h1>
+    </header>
+
+    <main class="star-map">
+      <section class="castle white">
+        <div>
+          <a href="wcastle.html">White Castle</a>
+          <a href="wcastle.html"
+            ><img src="images/whitecastle.webp" alt="White Castle"
+          /></a>
+        </div>
+        <div class="stats" id="wTotalStats" aria-live="polite"></div>
+      </section>
+
+      <section class="castle blue">
+        <div>
+          <a href="ucastle.html">Blue Castle</a>
+          <a href="ucastle.html"
+            ><img src="images/bluecastle.webp" alt="Blue Castle"
+          /></a>
+        </div>
+        <div class="stats" id="uTotalStats" aria-live="polite"></div>
+      </section>
+
+      <section class="castle black">
+        <div>
+          <a href="bcastle.html">Black Castle</a>
+          <a href="bcastle.html"
+            ><img src="images/blackcastle.webp" alt="Black Castle"
+          /></a>
+        </div>
+        <div class="stats" id="bTotalStats" aria-live="polite"></div>
+      </section>
+
+      <section class="castle red">
+        <div>
+          <a href="rcastle.html">Red Castle</a>
+          <a href="rcastle.html"
+            ><img src="images/redcastle.webp" alt="Red Castle"
+          /></a>
+        </div>
+        <div class="stats" id="rTotalStats" aria-live="polite"></div>
+      </section>
+
+      <section class="castle green">
+        <div>
+          <a href="gcastle.html">Green Castle</a>
+          <a href="gcastle.html"
+            ><img src="images/greencastle.webp" alt="Green Castle"
+          /></a>
+        </div>
+        <div class="stats" id="gTotalStats" aria-live="polite"></div>
+      </section>
+
+      <section class="arzakon">
+        <a href="confrontarzakon.html" id="arzakonLink">
+          <span id="arzakonText">Confront Arzakon!</span>
+          <img src="images/arzakon.png" alt="Arzakon" />
+        </a>
+        <p class="score">Total Score: <span id="score">Loading.</span></p>
+      </section>
+
+      <section class="centerbottom"></section>
+    </main>
+
+    <button
+      type="button"
+      class="clear-data"
+      onclick="location.href = 'index.html'"
+    >
+      Back
+    </button>
+
+    <script src="mainpages.js"></script>
+    <script defer>
+      (function () {
+        updateScore();
+        updateAllStats();
+        if (localStorage.getItem("game_complete") === "true") {
+          document.getElementById("arzakonText").textContent =
+            "Arzakon Is Banished!";
+        }
+      })();
+    </script>
+  </body>
+</html>
