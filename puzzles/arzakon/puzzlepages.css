@@ -6,6 +6,10 @@ body {
   background-repeat: repeat;
   background-position: center;
   background-attachment: fixed;
+  overscroll-behavior-y: none;
+}
+html {
+  overscroll-behavior-y: none;
 }
 body * {
   font-family: serif;
@@ -15,6 +19,7 @@ body * {
   top: 0;
   left: 0;
   right: 0;
+  transform: translateZ(0);
   background: url("images/purpskybg.jpg") center / cover no-repeat;
   color: #ffffff;
   padding: 14px 20px;
