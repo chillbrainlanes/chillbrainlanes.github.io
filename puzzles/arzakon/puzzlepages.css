@@ -68,8 +68,8 @@ body * {
     flex: 0 0 calc(49%);
   }
   .letter-box {
-    width: 72px;
-    height: 81px;
+    width: 135px;
+    height: 135px;
   }
   body {
     padding-top: 250px;
@@ -83,7 +83,7 @@ body * {
   margin-bottom: 12px;
 }
 .letter-box {
-  width: 32px;
+  width: 36px;
   height: 36px;
   border: 1px solid #000000;
   text-align: center;
