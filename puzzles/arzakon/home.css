@@ -5,9 +5,15 @@ body {
   background-repeat: repeat;
 }
 
-.clear-data {
+button {
   display: block;
   margin: 2rem auto;
+}
+
+.enter {
+  display: block;
+  margin: 2rem auto;
+  font-size: 3rem;
 }
 
 .star-map {
@@ -132,18 +138,6 @@ button {
 }
 
 .intro {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  margin: 0 auto 2rem;
-}
-
-.intro h1 {
-  margin: 0 0 1rem;
-  color: white;
-}
-
-.intro p {
   margin: 1rem auto;
   max-width: 1300px;
   font-size: 1.4rem;
