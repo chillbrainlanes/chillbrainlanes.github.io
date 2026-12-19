@@ -49,7 +49,7 @@ body * {
   font-size: 1.1rem;
 }
 .question-image {
-  width: 15%;
+  width: 22%;
 }
 @media (max-width: 1000px) {
   .question-image {
