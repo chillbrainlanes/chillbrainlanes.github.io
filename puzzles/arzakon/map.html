@@ -92,7 +92,6 @@
       Back
     </button>
 
-    <p class="centertext bigtext" style="color: #fff">Comments</p>
     <!-- begin wwww.htmlcommentbox.com -->
     <div id="HCB_comment_box" class="comments">
       <a href="http://www.htmlcommentbox.com">Comment Form</a> is loading
@@ -106,6 +105,17 @@
     <style>
       #HCB_comment_box,
       #HCB_comment_box * {
+        color: #fff !important;
+      }
+      #HCB_comment_box input:not([type="button"]):not([type="submit"]),
+      #HCB_comment_box textarea {
+        color: #000 !important;
+      }
+      #HCB_comment_box button,
+      #HCB_comment_box input[type="button"],
+      #HCB_comment_box input[type="submit"],
+      #HCB_comment_box .hcb-link {
+        background: #000 !important;
         color: #fff !important;
       }
     </style>
